@@ -1,0 +1,1 @@
+There is a question as to whether to create a text message program and just give it special features to text God.  Or should I create a app outside of the text message system that is used just for communications with God.
